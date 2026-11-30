@@ -6,7 +6,7 @@
    width="80mm"
    id="svg34"
    sodipodi:docname="instruction2_najat.svg"
-   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:xlink="http://www.w3.org/1999/xlink"
@@ -28,10 +28,10 @@
      inkscape:zoom="2.8758201"
      inkscape:cx="162.38846"
      inkscape:cy="147.26234"
-     inkscape:window-width="2145"
-     inkscape:window-height="1206"
-     inkscape:window-x="0"
-     inkscape:window-y="0"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
      inkscape:window-maximized="1"
      inkscape:current-layer="DrawingContent" />
   <title
@@ -695,7 +695,8 @@
       <text
          xml:space="preserve"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:31.75px;font-family:Consolas;-inkscape-font-specification:Consolas;writing-mode:lr-tb;direction:ltr;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-         id="text70"><textPath
+         id="text70"
+         transform="translate(0,5.2916665)"><textPath
            xlink:href="#path70"
            id="textPath70"
            dy="10 0 0 0 0 0 0 0 0">Нажать до упора</textPath></text>

@@ -23,5 +23,6 @@ title: Введение
 Изучим инструкцию по безопасному использованию тесткита:
 
 {{< cards >}}
+  {{< card link="activation" title="Приготовление реактивов" icon="document-text" subtitle="Инструкция по приготовлению реактивов" >}}
   {{< card link="testkit-instructions" title="Инструкция по применению" icon="document-text" subtitle="Изучим как пользоваться и интерпретировать результаты" >}}
 {{< /cards >}}

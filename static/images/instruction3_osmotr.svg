@@ -6,7 +6,7 @@
    width="297mm"
    id="svg28"
    sodipodi:docname="instruction3_osmotr.svg"
-   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
@@ -24,15 +24,16 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
-     inkscape:zoom="2.8758201"
-     inkscape:cx="447.87224"
-     inkscape:cy="454.65292"
+     inkscape:zoom="2.0335119"
+     inkscape:cx="456.84513"
+     inkscape:cy="382.83523"
      inkscape:window-width="1920"
      inkscape:window-height="1009"
      inkscape:window-x="-8"
      inkscape:window-y="-8"
      inkscape:window-maximized="1"
-     inkscape:current-layer="Page" />
+     inkscape:current-layer="DrawingContent"
+     showguides="false" />
   <title
      id="title1">FreeCAD SVG Export</title>
   <desc
@@ -162,12 +163,14 @@
          font-weight="400"
          stroke="none"
          transform="matrix(1,0,0,1,1485,1050)"
-         id="g5">
+         id="g5"
+         style="fill:#f1f3f5;fill-opacity:1">
         <path
            d="M80.0065,75.915 L-79.9935,75.915 L-79.9935,73.915 L-70.3583,73.915 L-56.1076,73.915 L-39.043,73.915 L-20.0204,73.915 L0.00650467,73.915 L20.0334,73.915 L39.056,73.915 L56.1206,73.915 L70.3713,73.915 L80.0065,73.915 L80.0065,75.915"
            fill-rule="evenodd"
            vector-effect="non-scaling-stroke"
-           id="path5" />
+           id="path5"
+           style="fill:#f1f3f5;fill-opacity:1" />
       </g>
       <g
          fill="none"
@@ -238,12 +241,14 @@
          stroke-opacity="1"
          stroke-width="3.5"
          transform="matrix(1,0,0,1,1485,1050)"
-         id="g9">
+         id="g9"
+         style="fill:#f1f3f5;fill-opacity:1">
         <path
            d="M80.0065,75.915 L-79.9935,75.915"
            fill-rule="evenodd"
            vector-effect="none"
-           id="path9" />
+           id="path9"
+           style="fill:#f1f3f5;fill-opacity:1" />
       </g>
       <g
          fill="none"
@@ -276,12 +281,14 @@
          stroke-opacity="1"
          stroke-width="3.5"
          transform="matrix(1,0,0,1,1485,1050)"
-         id="g11">
+         id="g11"
+         style="fill:#f1f3f5;fill-opacity:1">
         <path
            d="M80.0065,75.915 L80.0065,73.915"
            fill-rule="evenodd"
            vector-effect="none"
-           id="path11" />
+           id="path11"
+           style="fill:#f1f3f5;fill-opacity:1" />
       </g>
       <g
          fill="none"
@@ -295,13 +302,8 @@
          stroke-opacity="1"
          stroke-width="3.5"
          transform="matrix(1,0,0,1,1485,1050)"
-         id="g12">
-        <path
-           d="M90.0065,73.915 L-89.9935,73.915"
-           fill-rule="evenodd"
-           vector-effect="none"
-           id="path12" />
-      </g>
+         id="g12"
+         style="fill:#f1f3f5;fill-opacity:1" />
       <g
          fill="none"
          font-family="Segoe UI"
@@ -314,12 +316,14 @@
          stroke-opacity="1"
          stroke-width="3.5"
          transform="matrix(1,0,0,1,1485,1050)"
-         id="g13">
+         id="g13"
+         style="fill:#f1f3f5;fill-opacity:1">
         <path
            d="M90.0065,-176.085 L-89.9935,-176.085"
            fill-rule="evenodd"
            vector-effect="none"
-           id="path13" />
+           id="path13"
+           style="fill:#f1f3f5;fill-opacity:1" />
       </g>
       <g
          fill="none"
@@ -333,51 +337,8 @@
          stroke-opacity="1"
          stroke-width="3.5"
          transform="matrix(1,0,0,1,1485,1050)"
-         id="g14">
-        <path
-           d="M90.0065,73.915 L90.0065,-176.085"
-           fill-rule="evenodd"
-           vector-effect="none"
-           id="path14" />
-      </g>
-      <g
-         fill="none"
-         font-family="Segoe UI"
-         font-size="31.75"
-         font-style="normal"
-         font-weight="400"
-         stroke="#212529"
-         stroke-linecap="round"
-         stroke-linejoin="bevel"
-         stroke-opacity="1"
-         stroke-width="3.5"
-         transform="matrix(1,0,0,1,1485,1050)"
-         id="g15">
-        <path
-           d="M89.9935,-215.915 L-90.0065,-215.915"
-           fill-rule="evenodd"
-           vector-effect="none"
-           id="path15" />
-      </g>
-      <g
-         fill="none"
-         font-family="Segoe UI"
-         font-size="31.75"
-         font-style="normal"
-         font-weight="400"
-         stroke="#212529"
-         stroke-linecap="round"
-         stroke-linejoin="bevel"
-         stroke-opacity="1"
-         stroke-width="3.5"
-         transform="matrix(1,0,0,1,1485,1050)"
-         id="g16">
-        <path
-           d="M-90.0065,-175.915 L-90.0065,-215.915"
-           fill-rule="evenodd"
-           vector-effect="none"
-           id="path16" />
-      </g>
+         id="g14"
+         style="fill:#f1f3f5;fill-opacity:1" />
       <g
          fill="none"
          font-family="Segoe UI"
@@ -447,12 +408,14 @@
          stroke-opacity="1"
          stroke-width="3.5"
          transform="matrix(1,0,0,1,1485,1050)"
-         id="g20">
+         id="g20"
+         style="fill:#f1f3f5;fill-opacity:1">
         <path
            d="M-79.9935,75.915 L-79.9935,73.915"
            fill-rule="evenodd"
            vector-effect="none"
-           id="path20" />
+           id="path20"
+           style="fill:#f1f3f5;fill-opacity:1" />
       </g>
       <g
          fill="none"
@@ -466,32 +429,8 @@
          stroke-opacity="1"
          stroke-width="3.5"
          transform="matrix(1,0,0,1,1485,1050)"
-         id="g21">
-        <path
-           d="M-89.9935,73.915 L-89.9935,-175.915"
-           fill-rule="evenodd"
-           vector-effect="none"
-           id="path21" />
-      </g>
-      <g
-         fill="none"
-         font-family="Segoe UI"
-         font-size="31.75"
-         font-style="normal"
-         font-weight="400"
-         stroke="#212529"
-         stroke-linecap="round"
-         stroke-linejoin="bevel"
-         stroke-opacity="1"
-         stroke-width="3.5"
-         transform="matrix(1,0,0,1,1485,1050)"
-         id="g22">
-        <path
-           d="M89.9935,-176.085 L89.9935,-215.915"
-           fill-rule="evenodd"
-           vector-effect="none"
-           id="path22" />
-      </g>
+         id="g21"
+         style="fill:#f1f3f5;fill-opacity:1" />
       <g
          fill="none"
          font-family="Segoe UI"
@@ -532,76 +471,89 @@
       </g>
       <g
          id="g3-8"
-         transform="matrix(3.0106226,0,0,3.0106226,843.38357,1050.2305)">
+         transform="matrix(3.0106226,0,0,3.0106226,843.38357,1050.2305)"
+         style="fill:#cfcfe7;fill-opacity:1">
         <path
            stroke="#000000"
            stroke-width="2"
            fill="none"
            d="m 55.160307,94.213656 a 70,100 71.212598 0 0 74.622253,-78.1991"
-           id="path1-8" />
+           id="path1-8"
+           style="fill:#cfcfe7;fill-opacity:1" />
         <path
            stroke="#000000"
            stroke-width="2"
            fill="none"
            d="M 55.160307,94.213656 A 70,100 71.212598 0 1 161.98832,110.68657"
-           id="path2-2" />
+           id="path2-2"
+           style="fill:#cfcfe7;fill-opacity:1" />
         <path
            stroke="#000000"
            stroke-width="2"
            fill="none"
            d="M 127.64771,27.844394 A 65,30 71.212598 0 1 153.0822,102.61162"
-           id="path3-4" />
+           id="path3-4"
+           style="fill:#cfcfe7;fill-opacity:1" />
         <path
            id="pupil"
            stroke="#000000"
            stroke-width="2"
            fill="#000000"
-           d="m 143.79103,56.669092 a 7.0000005,9.0000008 71.212598 0 0 4.50881,13.254081" />
+           d="m 143.79103,56.669092 a 7.0000005,9.0000008 71.212598 0 0 4.50881,13.254081"
+           style="fill:#cfcfe7;fill-opacity:1" />
         <g
            id="eyelashs"
-           transform="rotate(-18.787402,15.091986,-39.381944)">
+           transform="rotate(-18.787402,15.091986,-39.381944)"
+           style="fill:#cfcfe7;fill-opacity:1">
           <path
              id="eylash1"
              stroke="#000000"
              stroke-width="1"
              fill="#000000"
-             d="m 105,51.857 6,7" />
+             d="m 105,51.857 6,7"
+             style="fill:#cfcfe7;fill-opacity:1" />
           <path
              id="eylash2"
              stroke="#000000"
              stroke-width="1"
              fill="#000000"
-             d="m 104,53.882 6,7" />
+             d="m 104,53.882 6,7"
+             style="fill:#cfcfe7;fill-opacity:1" />
           <path
              id="eylash3"
              stroke="#000000"
              stroke-width="1"
              fill="#000000"
-             d="m 103,55.729 6,7" />
+             d="m 103,55.729 6,7"
+             style="fill:#cfcfe7;fill-opacity:1" />
           <path
              id="eylash4"
              stroke="#000000"
              stroke-width="1"
              fill="#000000"
-             d="m 102,57.434 6,7" />
+             d="m 102,57.434 6,7"
+             style="fill:#cfcfe7;fill-opacity:1" />
         </g>
         <path
-           style="fill:none;stroke:#000000;stroke-width:2.65726;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:2.65726, 5.31452;stroke-dashoffset:0;marker-end:url(#ArrowWideRounded)"
+           style="fill:#cfcfe7;stroke:#000000;stroke-width:2.65726;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:2.65726, 5.31452;stroke-dashoffset:0;marker-end:url(#ArrowWideRounded);fill-opacity:1"
            d="M 151.36243,60.959577 202.09098,37.734446"
            id="path28"
            sodipodi:nodetypes="cc" />
       </g>
     </g>
-    <text
-       xml:space="preserve"
-       style="font-size:31.75px;font-family:Consolas;-inkscape-font-specification:Consolas;writing-mode:lr-tb;direction:ltr;fill:#000000;fill-opacity:1;stroke:none;stroke-width:7.99999;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:7.99999, 16;stroke-dashoffset:0"
-       x="1314.7192"
-       y="1305.5188"
-       id="text29"><tspan
-         sodipodi:role="line"
-         id="tspan29"
-         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:8"
-         x="1314.7192"
-         y="1305.5188">Проверь перфорацию</tspan></text>
+    <rect
+       style="display:inline;fill:#f1f3f5;fill-opacity:1;stroke:#000000;stroke-width:3.50000002;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;stroke-dasharray:none"
+       id="rect1"
+       width="179.0594"
+       height="249.9015"
+       x="1395.3945"
+       y="874.659" />
+    <rect
+       style="display:inline;fill:#f1f3f5;fill-opacity:1;stroke:#000000;stroke-width:3.48068;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+       id="rect2"
+       width="179.5732"
+       height="40.353878"
+       x="1395.1111"
+       y="834.65582" />
   </g>
 </svg>
